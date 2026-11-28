@@ -84,7 +84,7 @@ The goal of this project is to structure and analyze a dataset of **11,825 medic
 
 ## Dashboard Preview
 
-![Healthcare-Data-Analysis-Dashboard](Snapshot%20of%20the%20Dashboard.png)
+![Healthcare-Data-Analysis-Dashboard](Snapshot_of_the_Dashboard.png)
 
 ---
 
