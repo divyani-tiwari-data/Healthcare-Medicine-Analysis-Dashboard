@@ -56,3 +56,24 @@ The dataset consists of **11,825 records** across **7 columns**:
 
 ##  Scope & Disclaimer
 *This dashboard is created strictly for **data analysis and visualization purposes**. It is not intended for medical advice or prescription recommendations.*
+
+---
+
+## How to Use
+
+1. Download the `.pbix` (Power BI file) and the dataset file from this repository.
+2. Open the `.pbix` file in Microsoft Power BI Desktop.
+3. Reconnect the dataset source locally if prompted to load the interactive dashboard properly.
+4. Check out the `Snapshot of the Dashboard.png` file for a quick preview of the final design!
+
+---
+
+## Dashboard Preview
+
+![Healthcare Data Analysis Dashboard](Snapshot%20of%20the%20Dashboard.png)
+
+---
+
+## Author
+
+**Divyani Tiwari** | B.Sc. Computer Science & Mathematics Student | Aspiring Data Analyst
