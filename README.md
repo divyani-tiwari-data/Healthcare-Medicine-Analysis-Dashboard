@@ -3,7 +3,7 @@ An interactive pharmaceutical catalog and manufacturer analytics dashboard built
 
 ---
 
-## Problem Statement
+## Project Overview 
 This project analyzes a dataset of **11,825 medicines** across **22 dosage categories**, **759 pharmaceutical manufacturers**, and **3,358 distinct chemical compositions**. The dashboard enables users to explore category distribution, identify the most common active compositions, and compare leading manufacturers through interactive filters.
 
 ---
@@ -26,6 +26,20 @@ The dataset consists of **11,825 records** across **7 columns**:
 * **Power BI Desktop:** Interactive dashboard layout, KPI cards, and visual storytelling
 * **Power Query:** Data loading, formatting, and preprocessing
 * **DAX (Data Analysis Expressions):** Calculated columns (`Category`) and dynamic KPI measures
+
+---
+
+## Problem Statement
+
+Pharmaceutical catalogs often contain thousands of medicine entries without unique tracking identifiers or standardized dosage classifications, making it difficult to evaluate product distribution, compare manufacturer portfolios, and identify dominant chemical formulations. 
+
+The goal of this project is to structure and analyze a dataset of **11,825 medicines** using **Microsoft Excel** and **Power BI Desktop** to build an interactive dashboard that answers the following key business questions:
+
+* What is the overall scale of the pharmaceutical dataset in terms of total medicines, dosage categories, manufacturers, and unique chemical compositions?
+* Which dosage forms (such as Tablets, Capsules, Creams, Drops, Injections, and Syrups) account for the largest share of the medicine catalog?
+* What are the most frequently occurring active chemical compositions across all listed medicines?
+* Which pharmaceutical companies lead the catalog by total medicine count?
+* How do medicine counts, top compositions, and category shares change when filtered by a specific dosage category or manufacturer?
 
 ---
 
